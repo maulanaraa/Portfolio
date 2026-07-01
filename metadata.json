@@ -1,0 +1,6 @@
+{
+  "name": "Developer Portfolio",
+  "description": "A clean and modern personal portfolio website featuring an interactive project gallery, a functional contact form, and a downloadable elegant resume.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
